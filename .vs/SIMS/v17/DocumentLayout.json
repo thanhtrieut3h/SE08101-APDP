@@ -3,27 +3,28 @@
   "WorkspaceRootPath": "C:\\SE08101\\SIMS\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|c:\\se08101\\sims\\sims\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|solutionrelative:sims\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|c:\\se08101\\sims\\sims\\views\\shared\\_mainlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|solutionrelative:sims\\views\\shared\\_mainlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|c:\\se08101\\sims\\sims\\views\\shared\\partials\\_footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|solutionrelative:sims\\views\\shared\\partials\\_footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|c:\\se08101\\sims\\sims\\views\\shared\\partials\\_navbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|solutionrelative:sims\\views\\shared\\partials\\_navbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|c:\\se08101\\sims\\sims\\views\\shared\\partials\\_sidebar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|solutionrelative:sims\\views\\shared\\partials\\_sidebar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|c:\\se08101\\sims\\sims\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|solutionrelative:sims\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|\\\\vmware-host\\Shared Folders\\Desktop\\adminkit-main\\adminkit-main\\static\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|c:\\se08101\\sims\\sims\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|solutionrelative:sims\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|c:\\se08101\\sims\\sims\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|solutionrelative:sims\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|c:\\se08101\\sims\\sims\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|solutionrelative:sims\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|c:\\se08101\\sims\\sims\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|solutionrelative:sims\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,77 +39,79 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\SE08101\\SIMS\\SIMS\\Views\\Dashboard\\Index.cshtml",
-              "RelativeDocumentMoniker": "SIMS\\Views\\Dashboard\\Index.cshtml",
-              "ToolTip": "C:\\SE08101\\SIMS\\SIMS\\Views\\Dashboard\\Index.cshtml",
-              "RelativeToolTip": "SIMS\\Views\\Dashboard\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-29T09:05:59.21Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "_Footer.cshtml",
-              "DocumentMoniker": "C:\\SE08101\\SIMS\\SIMS\\Views\\Shared\\Partials\\_Footer.cshtml",
-              "RelativeDocumentMoniker": "SIMS\\Views\\Shared\\Partials\\_Footer.cshtml",
-              "ToolTip": "C:\\SE08101\\SIMS\\SIMS\\Views\\Shared\\Partials\\_Footer.cshtml",
-              "RelativeToolTip": "SIMS\\Views\\Shared\\Partials\\_Footer.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-29T09:03:25.953Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
               "Title": "_Navbar.cshtml",
               "DocumentMoniker": "C:\\SE08101\\SIMS\\SIMS\\Views\\Shared\\Partials\\_Navbar.cshtml",
               "RelativeDocumentMoniker": "SIMS\\Views\\Shared\\Partials\\_Navbar.cshtml",
               "ToolTip": "C:\\SE08101\\SIMS\\SIMS\\Views\\Shared\\Partials\\_Navbar.cshtml",
               "RelativeToolTip": "SIMS\\Views\\Shared\\Partials\\_Navbar.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKQAAAAGAAAAAAAAAA==",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAAAKYAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-29T08:58:12.508Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "_Sidebar.cshtml",
-              "DocumentMoniker": "C:\\SE08101\\SIMS\\SIMS\\Views\\Shared\\Partials\\_Sidebar.cshtml",
-              "RelativeDocumentMoniker": "SIMS\\Views\\Shared\\Partials\\_Sidebar.cshtml",
-              "ToolTip": "C:\\SE08101\\SIMS\\SIMS\\Views\\Shared\\Partials\\_Sidebar.cshtml",
-              "RelativeToolTip": "SIMS\\Views\\Shared\\Partials\\_Sidebar.cshtml",
-              "ViewState": "AgIAAGgAAAAAAAAAAAAAAG0AAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-29T08:53:12.283Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "index.html",
-              "DocumentMoniker": "\\\\vmware-host\\Shared Folders\\Desktop\\adminkit-main\\adminkit-main\\static\\index.html",
-              "ToolTip": "\\\\vmware-host\\Shared Folders\\Desktop\\adminkit-main\\adminkit-main\\static\\index.html",
-              "ViewState": "AgIAAB4DAAAAAAAAAAAmwDMDAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2026-06-29T08:47:07.408Z",
+              "WhenOpened": "2026-07-13T08:53:54.838Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "_MainLayout.cshtml",
-              "DocumentMoniker": "C:\\SE08101\\SIMS\\SIMS\\Views\\Shared\\_MainLayout.cshtml",
-              "RelativeDocumentMoniker": "SIMS\\Views\\Shared\\_MainLayout.cshtml",
-              "ToolTip": "C:\\SE08101\\SIMS\\SIMS\\Views\\Shared\\_MainLayout.cshtml",
-              "RelativeToolTip": "SIMS\\Views\\Shared\\_MainLayout.cshtml",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAAAC0AAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-29T08:46:30.907Z",
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\SE08101\\SIMS\\SIMS\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "SIMS\\Controllers\\LoginController.cs",
+              "ToolTip": "C:\\SE08101\\SIMS\\SIMS\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "SIMS\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAIwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T08:40:58.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\SE08101\\SIMS\\SIMS\\Program.cs",
+              "RelativeDocumentMoniker": "SIMS\\Program.cs",
+              "ToolTip": "C:\\SE08101\\SIMS\\SIMS\\Program.cs",
+              "RelativeToolTip": "SIMS\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBEAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T08:36:37.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\SE08101\\SIMS\\SIMS\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "SIMS\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\SE08101\\SIMS\\SIMS\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "SIMS\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T08:28:51.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\SE08101\\SIMS\\SIMS\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "SIMS\\Services\\UserService.cs",
+              "ToolTip": "C:\\SE08101\\SIMS\\SIMS\\Services\\UserService.cs",
+              "RelativeToolTip": "SIMS\\Services\\UserService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBEAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T08:27:40.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\SE08101\\SIMS\\SIMS\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "SIMS\\Interfaces\\IUserService.cs",
+              "ToolTip": "C:\\SE08101\\SIMS\\SIMS\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "SIMS\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T08:24:59.308Z",
               "EditorCaption": ""
             }
           ]

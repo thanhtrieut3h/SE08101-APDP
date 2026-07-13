@@ -1,3 +1,9 @@
+using Microsoft.EntityFrameworkCore;
+using SIMS.DatabaseContext;
+using SIMS.Interfaces;
+using SIMS.Repositories;
+using SIMS.Services;
+
 namespace SIMS
 {
     public class Program
@@ -5,6 +11,11 @@ namespace SIMS
         public static void Main(string[] args)
         {
             var builder = WebApplication.CreateBuilder(args);
+
+            // config connect to database
+            builder.Services.AddDbContext<SimsDbContext>(option => option.UseSqlServer(builder.Configuration.GetConnectionString("DefaultSqlServer")));
+            builder.Services.AddScoped<IUserRepository, UserRepository>();
+            builder.Services.AddScoped<IUserService, UserService>();
 
             // Add services to the container.
             builder.Services.AddControllersWithViews();
