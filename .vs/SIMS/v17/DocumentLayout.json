@@ -3,28 +3,8 @@
   "WorkspaceRootPath": "C:\\SE08101\\SIMS\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|c:\\se08101\\sims\\sims\\views\\shared\\partials\\_navbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|solutionrelative:sims\\views\\shared\\partials\\_navbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|c:\\se08101\\sims\\sims\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|solutionrelative:sims\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|c:\\se08101\\sims\\sims\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|solutionrelative:sims\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|c:\\se08101\\sims\\sims\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|solutionrelative:sims\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|c:\\se08101\\sims\\sims\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|solutionrelative:sims\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|c:\\se08101\\sims\\sims\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{00FA3B03-39B4-4363-A9D6-521027A1D5CD}|SIMS\\SIMS.csproj|solutionrelative:sims\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -39,79 +19,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "_Navbar.cshtml",
-              "DocumentMoniker": "C:\\SE08101\\SIMS\\SIMS\\Views\\Shared\\Partials\\_Navbar.cshtml",
-              "RelativeDocumentMoniker": "SIMS\\Views\\Shared\\Partials\\_Navbar.cshtml",
-              "ToolTip": "C:\\SE08101\\SIMS\\SIMS\\Views\\Shared\\Partials\\_Navbar.cshtml",
-              "RelativeToolTip": "SIMS\\Views\\Shared\\Partials\\_Navbar.cshtml",
-              "ViewState": "AgIAAJwAAAAAAAAAAAAAAKYAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-07-13T08:53:54.838Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "LoginController.cs",
               "DocumentMoniker": "C:\\SE08101\\SIMS\\SIMS\\Controllers\\LoginController.cs",
               "RelativeDocumentMoniker": "SIMS\\Controllers\\LoginController.cs",
               "ToolTip": "C:\\SE08101\\SIMS\\SIMS\\Controllers\\LoginController.cs",
               "RelativeToolTip": "SIMS\\Controllers\\LoginController.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAAAIwC4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAADUAAAAAAAAAAAAIwDwAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T08:40:58.555Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\SE08101\\SIMS\\SIMS\\Program.cs",
-              "RelativeDocumentMoniker": "SIMS\\Program.cs",
-              "ToolTip": "C:\\SE08101\\SIMS\\SIMS\\Program.cs",
-              "RelativeToolTip": "SIMS\\Program.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBEAAABEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T08:36:37.735Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "UserRepository.cs",
-              "DocumentMoniker": "C:\\SE08101\\SIMS\\SIMS\\Repositories\\UserRepository.cs",
-              "RelativeDocumentMoniker": "SIMS\\Repositories\\UserRepository.cs",
-              "ToolTip": "C:\\SE08101\\SIMS\\SIMS\\Repositories\\UserRepository.cs",
-              "RelativeToolTip": "SIMS\\Repositories\\UserRepository.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T08:28:51.415Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "UserService.cs",
-              "DocumentMoniker": "C:\\SE08101\\SIMS\\SIMS\\Services\\UserService.cs",
-              "RelativeDocumentMoniker": "SIMS\\Services\\UserService.cs",
-              "ToolTip": "C:\\SE08101\\SIMS\\SIMS\\Services\\UserService.cs",
-              "RelativeToolTip": "SIMS\\Services\\UserService.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBEAAABAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T08:27:40.39Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "IUserService.cs",
-              "DocumentMoniker": "C:\\SE08101\\SIMS\\SIMS\\Interfaces\\IUserService.cs",
-              "RelativeDocumentMoniker": "SIMS\\Interfaces\\IUserService.cs",
-              "ToolTip": "C:\\SE08101\\SIMS\\SIMS\\Interfaces\\IUserService.cs",
-              "RelativeToolTip": "SIMS\\Interfaces\\IUserService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T08:24:59.308Z",
+              "WhenOpened": "2026-07-21T12:05:52.53Z",
               "EditorCaption": ""
             }
           ]

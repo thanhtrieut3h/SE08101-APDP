@@ -3,6 +3,8 @@ using SIMS.DatabaseContext;
 using SIMS.Interfaces;
 using SIMS.Repositories;
 using SIMS.Services;
+using Microsoft.AspNetCore.Authentication.Cookies;
+
 
 namespace SIMS
 {
@@ -14,11 +16,25 @@ namespace SIMS
 
             // config connect to database
             builder.Services.AddDbContext<SimsDbContext>(option => option.UseSqlServer(builder.Configuration.GetConnectionString("DefaultSqlServer")));
+            // registe services
             builder.Services.AddScoped<IUserRepository, UserRepository>();
             builder.Services.AddScoped<IUserService, UserService>();
 
             // Add services to the container.
             builder.Services.AddControllersWithViews();
+            builder.Services.AddHttpContextAccessor();
+            builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationScheme).AddCookie(option =>
+            {
+                option.LoginPath = "/Login";
+                option.LogoutPath = "/Login/Logout";
+                option.AccessDeniedPath = "/Auth/AccessDenied";
+            });
+            builder.Services.AddAuthorization(option =>
+            {
+                option.AddPolicy("AdminOnly", policy => policy.RequireRole("Admin"));
+                option.AddPolicy("StudentOnly", policy => policy.RequireRole("Student"));
+                option.AddPolicy("TeacherOnly", policy => policy.RequireRole("Teacher"));
+            });
 
             var app = builder.Build();
 
@@ -35,6 +51,7 @@ namespace SIMS
 
             app.UseRouting();
 
+            app.UseAuthentication();
             app.UseAuthorization();
 
             app.MapControllerRoute(

@@ -1,6 +1,10 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Authentication;
+using Microsoft.AspNetCore.Authentication.Cookies;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 using SIMS.Interfaces;
 using SIMS.Models;
+using System.Security.Claims;
 
 namespace SIMS.Controllers
 {
@@ -28,6 +32,19 @@ namespace SIMS.Controllers
                 var user = await userService.LoginUserAsync(username, password);
                 if (user != null)
                 {
+                    // ma hoa thong tin nguoi dung va luu vao cookie
+                    var claims = new List<Claim>
+                    {
+                        new Claim(ClaimTypes.Name, user.Username),
+                        new Claim(ClaimTypes.Role, user.Role)
+                    };
+                    var identity = new ClaimsIdentity(claims, CookieAuthenticationDefaults.AuthenticationScheme);
+
+                    await HttpContext.SignInAsync(
+                        CookieAuthenticationDefaults.AuthenticationScheme,
+                        new ClaimsPrincipal(identity)
+                    );
+
                     // chuyen vao DashboardController
                     return RedirectToAction("Index", "Dashboard");
                 }
@@ -38,8 +55,14 @@ namespace SIMS.Controllers
         }
 
         [HttpPost]
+        [Authorize]
         public async Task<IActionResult> Logout()
         {
+            await HttpContext.SignOutAsync(CookieAuthenticationDefaults.AuthenticationScheme);
+            foreach (var cookie in Request.Cookies.Keys)
+            {
+                Response.Cookies.Delete(cookie);
+            }
             return RedirectToAction("Index", "Login");
         }
     }
